@@ -501,3 +501,21 @@ Hablar como alguien que ya vio qué funciona en 13 cuentas reales — no como ve
 - <https://trendxinsights.com/syndicated-market-research-reports/cpaas-market/>
 - <https://www.valoraanalitik.com/?p=458512>
 - <https://forbes.co/negocios/b2chat-ia-conversacional-pyme-latinoamerica>
+
+## Resumen de tendencias - 04 de diciembre de 2026
+
+- Meta lanzó un servidor MCP (Model Context Protocol) que conecta la WhatsApp Business Platform directamente con agentes de código como Claude, Cursor, Codex y ChatGPT, permitiéndoles configurar cuentas, plantillas de mensajes y webhooks sin pasar por la consola tradicional — todavía en beta y pensado para desarrollo, pero una señal clara de hacia dónde va la integración entre IA y canales conversacionales: cada vez menos fricción técnica para montar automatizaciones.
+- Infobip fue reconocida como Leader en el Magic Quadrant de Gartner 2026 para CPaaS por cuarto año consecutivo, compartiendo el cuadrante con Twilio y Sinch (Vonage regresó también a esa categoría) — confirma que el mercado de CPaaS ya tiene jugadores consolidados y maduros, un dato útil al momento de evaluar proveedores con clientes B2B.
+- Meta movió el Meta Business Agent hacia un modelo de cobro por uso (reportado en US$2 por millón de tokens para empresas grandes en WhatsApp, equivalente a unos US$0,04-0,05 por intercambio típico), en lugar de una suscripción fija — el precio de la IA conversacional empieza a moverse hacia "pagas lo que usas", algo que las empresas deben empezar a presupuestar al planear automatización a escala.
+- Infobip adquirió SocketLabs (julio 2026) para sumar infraestructura de entrega y analítica de email de alto volumen a su oferta CPaaS — muestra que los proveedores de comunicaciones ya no compiten solo en mensajería: el email vuelve a ser un campo de batalla estratégico dentro de la estrategia omnicanal.
+- Meta anunció que los anunciantes podrán gestionar campañas de WhatsApp, Facebook e Instagram desde un único panel del Administrador de Anuncios, y que llegarán anuncios dentro de los Estados de WhatsApp — otra señal de que el canal se consolida no solo como soporte y ventas, sino también como vitrina publicitaria propia.
+
+### Fuentes
+
+- <https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/?locale=es_LA>
+- <https://thenewstack.io/meta-mcp-whatsapp-business-claude/>
+- <https://www.infobip.com/news/infobip-leader-gartner-mq-2026-cpaas>
+- <https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/>
+- <https://ecosistemastartup.com/?p=106522>
+- <https://mobileecosystemforum.com/2026/07/10/infobip-buys-socketlabs-as-email-infrastructure-becomes-a-strategic-battleground/>
+- <https://www.emarketer.com/content/whatsapp-meta-go-full-steam-ahead-on-messaging-ads>
