@@ -519,3 +519,22 @@ Hablar como alguien que ya vio qué funciona en 13 cuentas reales — no como ve
 - <https://ecosistemastartup.com/?p=106522>
 - <https://mobileecosystemforum.com/2026/07/10/infobip-buys-socketlabs-as-email-infrastructure-becomes-a-strategic-battleground/>
 - <https://www.emarketer.com/content/whatsapp-meta-go-full-steam-ahead-on-messaging-ads>
+
+## Resumen de tendencias - 11 de diciembre de 2026
+
+- WhatsApp se mantiene como el canal de mensajería dominante en Latinoamérica: su volumen creció 18% interanual en la región y el 92% de los usuarios de internet latinoamericanos lo usa (Infobip / Statista vía Blip) — confirma que sigue siendo la apuesta prioritaria para cualquier estrategia de ventas o fidelización digital en la región.
+- Infobip reporta que las marcas que combinan datos, IA y canales como WhatsApp pueden aumentar hasta 30% sus conversiones en temporadas clave del año (fin de año, campañas de fin de temporada) — dato útil para un post sobre el retorno concreto de invertir en automatización conversacional, aunque conviene aclarar que es una cifra de proveedor sin metodología pública detallada.
+- A nivel global, la WhatsApp Business API ya procesa más de 100.000 millones de mensajes al mes, volumen que llevó a Meta a adoptar un modelo de precios por conversación desde julio de 2025 — contexto relevante para explicar a clientes B2B cómo se factura hoy el canal y por qué la estrategia de mensajes debe optimizarse.
+- El mercado global de CPaaS sigue creciendo con fuerza: las estimaciones van desde ~US$21.000 millones en 2026 (Mordor Intelligence, +14% anual hasta 2031) hasta proyecciones más agresivas de Juniper Research que superan los US$34.000 millones para el mismo año — más allá de la cifra exacta, el consenso es crecimiento sostenido de doble dígito, señal de que las empresas siguen apostando por estos canales.
+- WhatsApp Business prepara el lanzamiento de nombres de usuario (username), que permitirán a los clientes contactar a una empresa sin revelar su número de teléfono — un cambio de privacidad que las marcas deberán considerar en cómo identifican y reconocen a clientes recurrentes en sus flujos de atención y ventas.
+- CM.com destaca que el SMS B2B sigue siendo relevante como canal "de respaldo" y para gestionar múltiples cuentas con experiencias personalizadas a gran escala — refuerza el argumento de que la estrategia ganadora en Latam es multicanal (WhatsApp + SMS + email), no depender de un solo canal.
+
+### Fuentes
+
+- <https://mobileecosystemforum.com/2026/01/06/latin-america-messaging-in-2025-what-changed-and-what-it-means-for-2026/>
+- <https://www.infobip.com/es/tendencias-de-mensajeria/analisis-regional>
+- <https://mobiletime.la/noticias/08/06/2026/comunicaciones-omnicanal-colombia/>
+- <https://www.blip.ai/blog/wp-content/uploads/2026/05/blip-ebook-pt-br-panorama-ejecutivo-retail-2026.pdf>
+- <https://www.tatacommunications.com/knowledge-base/cpaas/whatsapp-statistics>
+- <https://www.mordorintelligence.com/industry-reports/communication-platform-as-a-service-cpaas-market/market-size>
+- <https://www.cm.com/es-es/blog/usos-del-marketing-sms-marketing-b2b/>
