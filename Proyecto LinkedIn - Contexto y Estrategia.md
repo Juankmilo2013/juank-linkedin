@@ -538,3 +538,21 @@ Hablar como alguien que ya vio qué funciona en 13 cuentas reales — no como ve
 - <https://www.tatacommunications.com/knowledge-base/cpaas/whatsapp-statistics>
 - <https://www.mordorintelligence.com/industry-reports/communication-platform-as-a-service-cpaas-market/market-size>
 - <https://www.cm.com/es-es/blog/usos-del-marketing-sms-marketing-b2b/>
+
+## Resumen de tendencias - 18 de diciembre de 2026
+
+- Meta fijó el 14 de diciembre de 2026 como fecha para retirar de la WhatsApp Business API los asistentes de IA de propósito general (tipo "chatbot genérico"), en todos los mercados excepto Europa, Brasil y Turquía — la medida no afecta a los bots enfocados en atención y ventas de la propia marca, pero es clave aclarar la diferencia a clientes que usan IA conversacional para no generar alarma innecesaria.
+- En México, WhatsApp y la Asociación de Emprendedores (ASEM) realizaron el 9 de diciembre la jornada "Logra más con WhatsApp" para acercar IA a pymes; según el diagnóstico de ASEM, el 62,4% de las empresas mexicanas que venden por internet cierra sus ventas por WhatsApp (frente a 50,7% que usa Facebook) — un dato contundente para argumentar por qué WhatsApp debe ser el canal central de la estrategia de ventas digitales en Latam.
+- CEQUENS, proveedor global de CPaaS, anunció una alianza directa con WhatsApp para facilitar la comunicación empresarial — otra señal de que los proveedores de CPaaS siguen profundizando su integración nativa con el canal dominante de la región.
+- En Argentina, varias empresas buscan aprovechar la temporada de Navidad para vender por WhatsApp apoyadas en IA, tras los resultados del Cyber Monday — confirma que el patrón de usar IA conversacional en picos estacionales (fin de año, fechas comerciales) se repite en distintos países de Latam, no es exclusivo de un mercado.
+- Un proveedor de agentes de IA para WhatsApp reportó que 150 negocios que usan su herramienta generaron en conjunto cerca de US$10,8 millones en ventas asistidas por IA — cifra de un solo proveedor y sin auditoría externa, pero útil como ejemplo concreto de retorno para ilustrar el potencial de la automatización conversacional en pymes.
+- Gartner publicó su Magic Quadrant 2026 de CPaaS confirmando a Twilio, Infobip y Sinch como Líderes (con Vonage y Proximus Global también en el cuadrante superior) — refuerza que el mercado de proveedores CPaaS ya está maduro y consolidado, un argumento útil al posicionar a Masiv frente a clientes que comparan opciones.
+
+### Fuentes
+
+- <https://www.juancmejia.com/inteligencia-artificial/chatbots-con-ia-en-whatsapp-que-permite-meta-desde-el-14-de-diciembre-2026/>
+- <https://www.portafolio.co/negocios/empresas/ia-impulsa-uso-de-whatsapp-para-las-ventas-630001>
+- <https://www.itpro.com/marketing-comms/business-communications/357645/whatsapp-partners-with-cequens-to-ease-enterprise>
+- <https://mercado.com.ar/ruta-digital/tras-el-cybermonday-empresas-argentinas-buscan-vender-por-whatsapp-con-inteligencia-artificial-en-navidad>
+- <https://emprendedor.com/whatsapp-business-meta-agent-ia-impulsar-ventas-pymes-asi-funciona-entrevista-cursos-gratis-inteligencia-artificial/>
+- <https://www.cxtoday.com/?p=878270>
