@@ -556,3 +556,22 @@ Hablar como alguien que ya vio qué funciona en 13 cuentas reales — no como ve
 - <https://mercado.com.ar/ruta-digital/tras-el-cybermonday-empresas-argentinas-buscan-vender-por-whatsapp-con-inteligencia-artificial-en-navidad>
 - <https://emprendedor.com/whatsapp-business-meta-agent-ia-impulsar-ventas-pymes-asi-funciona-entrevista-cursos-gratis-inteligencia-artificial/>
 - <https://www.cxtoday.com/?p=878270>
+
+## Resumen de tendencias - 25 de diciembre de 2026
+
+- El informe Messaging Trends Report 2026 de Infobip confirma el salto de Latinoamérica en 2025: las interacciones empresa-cliente por canales digitales crecieron 62% interanual en la región, con Brasil liderando (+80%) y Colombia muy cerca (+84%) — dato fuerte para mostrarle a clientes que el canal digital ya no es "experimental" sino el canal de volumen en la región.
+- La penetración de WhatsApp como app dominante varía por país pero es altísima en todos: 85% en Brasil, 80% en Argentina y 75% en Colombia (Infobip) — útil para segmentar el discurso de ventas según el mercado del cliente.
+- Las interacciones impulsadas por IA conversacional en WhatsApp crecieron 25% interanual en Latinoamérica durante 2025 — refuerza que la automatización con IA ya no es diferencial sino expectativa básica del cliente final.
+- Meta lanzó globalmente el "Meta Business Agent" en WhatsApp (disponible también en Instagram DMs): el asistente de IA responde preguntas sobre el negocio, recomienda productos del catálogo, agenda citas, califica leads y puede cerrar ventas, derivando a un humano cuando hace falta — para empresas grandes, Meta ofrece integraciones personalizadas con plataformas como Shopify, Zendesk y Shopee, cobrando por uso de tokens desde agosto de 2026.
+- La WhatsApp Business API mantiene un modelo de precios por tipo de conversación (marketing ~US$0,041, utilidad ~US$0,02, autenticación ~US$0,03 por mensaje) mientras el uso de canales OTT como WhatsApp creció 110% — un argumento concreto para ayudar a clientes B2B a optimizar costos eligiendo bien el tipo de plantilla según el caso de uso.
+- La banca y los proveedores de pago en varios mercados deberán adoptar autenticación de dos factores alternativa al SMS para transacciones antes de abril de 2026 (nacionales) y octubre de 2026 (transfronterizas) — una oportunidad para posicionar WhatsApp u otros canales conversacionales como reemplazo o complemento del SMS en flujos de seguridad y verificación para clientes del sector financiero.
+
+### Fuentes
+
+- <https://cdn-web.infobip.com/uploads/markdown-exports/www.infobip.com/messaging-trends-report/regional-snapshot.md>
+- <https://www.infobip.com/es/tendencias-de-mensajeria/analisis-regional>
+- <https://www.elperuano.pe/noticia/296474-whatsapp-lidera-la-revolucion-conversacional-en-peru-y-america-latina>
+- <https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/>
+- <https://marketing4ecommerce.net/meta-business-agent/>
+- <https://www.mordorintelligence.com/industry-reports/communication-platform-as-a-service-cpaas-market/market-size>
+- <https://www.tatacommunications.com/knowledge-base/cpaas/whatsapp-statistics>
