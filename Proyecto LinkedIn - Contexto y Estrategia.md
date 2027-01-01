@@ -575,3 +575,21 @@ Hablar como alguien que ya vio qué funciona en 13 cuentas reales — no como ve
 - <https://marketing4ecommerce.net/meta-business-agent/>
 - <https://www.mordorintelligence.com/industry-reports/communication-platform-as-a-service-cpaas-market/market-size>
 - <https://www.tatacommunications.com/knowledge-base/cpaas/whatsapp-statistics>
+
+## Resumen de tendencias - 01 de enero de 2027
+
+- Meta confirmó oficialmente el retiro escalonado de los mensajes de marketing de la WhatsApp Cloud API: desde el 13 de abril de 2027 las cuentas nuevas ya no podrán enviarlos por ese medio, y desde el 13 de octubre de 2027 se elimina para todas las cuentas existentes, que deberán migrar a la nueva "Marketing Messages API" — los mensajes de servicio, utilidad y autenticación no se ven afectados, pero es un cambio técnico y de planeación que los clientes B2B de Masiv deben empezar a anticipar este año.
+- Desde el 1 de octubre de 2026 Meta empezó a cobrar las respuestas de servicio (mensajes de libre formato dentro de la ventana de 24 horas) y las plantillas de utilidad enviadas en esa misma ventana, aunque cada número de WhatsApp Business mantiene una cuota gratuita de 1.000 mensajes de servicio al mes antes de que aplique el cobro — un dato concreto y reciente para ayudar a clientes a entender y optimizar su factura de WhatsApp en 2027.
+- Un análisis de Mobile Ecosystem Forum (28 de diciembre de 2026) muestra que los ingresos del sector CPaaS siguen creciendo, pero los márgenes brutos están bajo presión: Bandwidth pasó de 40% a 36% de margen pese a crecer sus ingresos más de 21%, y Sinch bajó de 34,7% a 34,1% — el reto para los proveedores en 2027 ya no es solo crecer en volumen de tráfico sino convertir ese volumen en rentabilidad real, un argumento útil al hablar de valor agregado y no solo de precio por mensaje.
+- Forrester anticipó que actualizará su reporte "CPaaS Landscape" a inicios de 2027, en línea con el análisis de Omdia sobre el evento de analistas de Infobip, que señala que el valor del CPaaS está migrando de la simple conectividad hacia la orquestación de canales y la gestión de identidad del cliente — confirma que el mercado avanza hacia soluciones más integrales (no solo "enviar mensajes") como diferenciador frente a la competencia.
+- Estimaciones de mercado (fuente: Aurora Inbox, cifra de proveedor sin auditoría independiente) proyectan que el comercio conversacional en Latinoamérica pasaría de unos US$18.200 millones en 2026 a US$24.100 millones en 2027 (+32%), con cerca del 75% del volumen canalizado por WhatsApp y 4,7 millones de negocios vendiendo activamente por ese canal en la región — aunque la cifra exacta debe tomarse con cautela, la tendencia de fondo (el canal conversacional como motor de ventas en Latam) es consistente con reportes de años anteriores.
+
+### Fuentes
+
+- <https://developers.facebook.com/blog/post/2026/10/21/sunsetting-marketing-messages-on-the-cloud-api/>
+- <https://developers.facebook.com/documentation/business-messaging/whatsapp/marketing-messages/overview>
+- <https://respond.io/blog/whatsapp-pricing-change-2026>
+- <https://mobileecosystemforum.com/2026/12/28/cpaas-in-2026-revenues-continue-to-grow-but-margins-remain-the-challenge/>
+- <https://www.forrester.com/blogs/cpaas-has-changed-the-next-transformation-is-just-starting/>
+- <https://omdia.tech.informa.com/om146765/cpaas-value-is-migrating-from-connectivity-to-orchestration-and-identity-infobips-analyst-event-confirms>
+- <https://www.aurorainbox.com/2026/03/04/estadisticas-ecommerce-whatsapp-latam/>
